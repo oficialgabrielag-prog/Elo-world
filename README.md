@@ -1,2 +1,0 @@
-# Elo-world
-Social
