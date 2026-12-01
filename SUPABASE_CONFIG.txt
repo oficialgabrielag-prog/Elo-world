@@ -1,0 +1,46 @@
+CONFIGURAÇÃO E CREDENCIAIS SUPABASE — ELO
+===========================================
+
+Projecto: ELO
+Organização Supabase: Konecta
+Project Reference: ttnxvtwdtwnwvwnoutxv
+
+SUPABASE URL:
+https://ttnxvtwdtwnwvwnoutxv.supabase.co
+
+CHAVE PUBLICÁVEL (Publishable key):
+sb_publishable_Xs9J6LOthSTwttwEzMRJ1w_3B1FNu-w
+
+BUCKET DE STORAGE esperado:
+elo-media
+
+FICHEIRO DE CONFIGURAÇÃO:
+supabase.js
+
+O ficheiro supabase.js já contém o URL e a chave publicável acima.
+Não precisas de os copiar novamente se mantiveres esse ficheiro.
+
+SEGURANÇA:
+- A chave publishable/anon é apropriada para uso no cliente, desde que as
+  políticas RLS estejam correctamente configuradas.
+- NUNCA coloques a chave service_role no Expo Snack, App.js ou qualquer
+  ficheiro enviado para o dispositivo.
+- Não partilhes palavras-passe da conta Supabase.
+- As credenciais não substituem a criação das tabelas, políticas RLS e bucket.
+
+AUTENTICAÇÃO:
+O app usa Supabase Auth com email e palavra-passe.
+Se a confirmação de email estiver activa no painel Supabase, o registo pode
+criar a conta sem iniciar sessão imediatamente. Para entrada automática,
+a configuração de confirmação de email deve estar de acordo com a opção
+escolhida no painel:
+Authentication → Sign In / Providers → Email.
+
+PAINEL DO PROJECTO:
+https://supabase.com/dashboard/project/ttnxvtwdtwnwvwnoutxv
+
+NOTA:
+Este pacote não inclui uma chave service_role, nem deve incluir.
+A existência do bucket elo-media e das tabelas (profiles, posts, likes,
+messages e notifications), bem como as respectivas políticas RLS, deve ser
+confirmada/criada no painel Supabase antes de testar as funções da aplicação.
